@@ -14,3 +14,7 @@ local.properties
 # Build outputs
 *.apk
 *.aab
+
+# manual-build toolchain & outputs
+manual-build/.toolchain/
+manual-build/out/
